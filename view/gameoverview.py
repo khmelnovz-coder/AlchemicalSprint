@@ -1,4 +1,3 @@
-# view/gameoverview.py
 import arcade
 from view.gameview import GameView
 

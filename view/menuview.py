@@ -7,7 +7,7 @@ class MenuView(arcade.View):
         self.clear()
         arcade.set_background_color(arcade.color.CHARCOAL)
         arcade.draw_text(
-            "Алхимический Спринт — нажми ENTER для старта",
+            "Алхимический Спринт — нажми ENTER или пробел для старта",
             self.window.width / 2,
             self.window.height / 2,
             arcade.color.WHITE,
@@ -16,6 +16,6 @@ class MenuView(arcade.View):
         )
 
     def on_key_press(self, key: int, modifiers: int) -> None:
-        if key == arcade.key.ENTER:
+        if key in (arcade.key.ENTER, arcade.key.SPACE):
             from view.gameview import GameView
             self.window.show_view(GameView())

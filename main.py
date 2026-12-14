@@ -1,5 +1,4 @@
 import arcade
-
 from game import Sprint
 
 def main():
