@@ -44,6 +44,8 @@ class GameView(arcade.View):
                 self.blur_texture = arcade.Texture(blurred_img)
             else:
                 self.blur_texture = None
+        if self.paused:
+            return
         self.player.controller.on_key_press(symbol)
 
 
